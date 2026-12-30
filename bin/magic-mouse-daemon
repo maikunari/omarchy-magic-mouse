@@ -1092,6 +1092,8 @@ class Engine:
             # fingers rarely start together: drop the one-finger scroll (no page
             # swipe on lift) and let pick() see the pair
             self.scrolling = False
+            self.carry = False
+            self.bridged = 0.0
             self.primary = None
             self.t_ref = None
         key = self.pick(fingers)
